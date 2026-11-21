@@ -1,0 +1,9 @@
+{
+  "name": "google-photos",
+  "version": "1.0.0",
+  "description": "Google Photos for Claude: albums and uploads, download photos you pick, browser automation for what the APIs can't do (download or share any album), and incremental deduplicated album backup.",
+  "author": {"name": "Daniel Rosehill", "email": "public@danielrosehill.com", "url": "https://danielrosehill.com"},
+  "repository": "https://github.com/danielrosehill/Claude-Google-Photos-Plugin",
+  "license": "MIT",
+  "keywords": ["google-photos", "photos-library-api", "photos-picker-api", "album", "backup", "playwright"]
+}
