@@ -51,6 +51,10 @@ Google accounts are supported. See [`references/profile.md`](references/profile.
 Built from a private album-backup setup (weekly "Download all" of a shared family album, then dedup to a NAS, an offsite
 bucket and M-Disc), with album creation and the Picker added on 2026-11-21. Public, generic release: v1.0.
 
+## Complementary plugins
+
+- [`rclone-manager`](https://github.com/danielrosehill/Rclone-Manager): Routine rclone admin: install/update, add/list/edit/delete remotes, add/list/edit/remove mounts as systemd user units,…
+
 ## License
 
 MIT
