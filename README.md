@@ -53,7 +53,7 @@ bucket and M-Disc), with album creation and the Picker added on 2026-11-21. Publ
 
 ## Complementary plugins
 
-- [`rclone-manager`](https://github.com/danielrosehill/Rclone-Manager): Routine rclone admin: install/update, add/list/edit/delete remotes, add/list/edit/remove mounts as systemd user units,…
+- [`cloud-storage-tools`](https://github.com/danielrosehill/Rclone-Manager): Routine rclone admin: install/update, add/list/edit/delete remotes, add/list/edit/remove mounts as systemd user units,…
 
 ## License
 
