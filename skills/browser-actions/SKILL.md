@@ -9,6 +9,15 @@ These need a Chrome that is **already signed in** to the Google account. The rou
 field: a CDP URL, a browser-automation tool, or a remote Chrome. Never type passwords. If a sign-in page appears, stop
 and tell the user, following the profile's `signed_out_fix` if it has one.
 
+**Browser extension not connected?** (e.g. claude-in-chrome says "Browser extension is not connected".) The usual
+cause is simply that Chrome isn't open yet on that machine. Before switching route or asking the user:
+
+1. Check whether Chrome is running: `pgrep -x chrome` (macOS: `pgrep -x "Google Chrome"`).
+2. If not, open it for the user, detached: `nohup google-chrome >/dev/null 2>&1 &` (macOS: `open -a "Google Chrome"`).
+3. Wait ~5 seconds for the extension to load, then connect again (e.g. `tabs_context_mcp`).
+
+Only if it still fails after that, fall back to the profile's other routes.
+
 ## Download all (scriptable)
 
 ```bash
